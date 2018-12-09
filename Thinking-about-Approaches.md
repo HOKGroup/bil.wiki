@@ -2,8 +2,10 @@ BIL looks to fill a gap that exists in the market around building programming;  
 
 Those include at least two, WC3 efforts;  Bot and Brick
 
-1. Brick - http://brickschema.org/   https://github.com/BuildSysUniformMetadata/Brick 
-2. Bot - https://w3c-lbd-cg.github.io/bot/#intro   https://github.com/w3c-lbd-cg/bot
+1. Brick - http://brickschema.org/  
+ * https://github.com/BuildSysUniformMetadata/Brick 
+2. Bot - https://w3c-lbd-cg.github.io/bot/#intro 
+  * https://github.com/w3c-lbd-cg/bot
 
 
 
