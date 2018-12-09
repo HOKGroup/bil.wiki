@@ -1,4 +1,4 @@
-BIL looks to fill a gap that exists in the market around building programming;  There are several potentially aligned projects could link very nicely to the goals.
+BIL looks to fill a gap that exists in the market around building programming;  There are several potentially aligned projects could link very nicely to the output.
 
 Those include at least two, WC3 efforts;  Bot and Brick
 
